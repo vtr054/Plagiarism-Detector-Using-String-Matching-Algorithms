@@ -1,0 +1,9 @@
+Data structures and algorithms are the foundation of computer science. A data structure is a specialized format for organizing, processing, retrieving, and storing data. There are several basic and advanced types of data structures, including arrays, linked lists, stacks, queues, graphs, and trees. Algorithms are step-by-step procedures used for calculation, data processing, and automated reasoning.
+
+String matching is a critical problem in text processing and computer science. The naive string matching algorithm compares the pattern to all substrings of the text. This approach has a worst-case time complexity of O(N * M) because it backtracks and compares characters repeatedly.
+
+To improve efficiency, the Knuth-Morris-Pratt algorithm was developed. Knuth-Morris-Pratt is an efficient algorithm that searches for occurrences of a pattern within a text. It uses a precomputed prefix function, often called the Longest Prefix Suffix table, to avoid redundant character comparisons. By utilizing this table, the algorithm achieves a linear time complexity of O(N + M).
+
+Another widely used string matching algorithm is the Rabin-Karp algorithm. The rolling hash allows Rabin-Karp to run in linear time on average. It works by computing hash values for the pattern and for substrings of the text. If the hash values match, it performs a character-by-character comparison to ensure there is no collision. Rabin-Karp is especially useful for matching multiple patterns simultaneously.
+
+In conclusion, choosing the right algorithm depends on the specific use case and constraint requirements. Linear-time algorithms are essential for parsing massive corpora of academic or web data efficiently.

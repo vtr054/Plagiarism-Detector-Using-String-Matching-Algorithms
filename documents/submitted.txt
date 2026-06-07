@@ -1,0 +1,9 @@
+We are writing a custom plagiarism checker in Python. Data structures and algorithms are the foundation of computer science. This is a very interesting assignment for our university coursework.
+
+To search for patterns, we can use the naive algorithm. However, its efficiency is poor on large texts.
+
+knuth-morris-pratt is an efficient algorithm that searches for occurrences of a pattern within a text! It works by using an LPS table to keep track of characters. By utilizing this table, the algorithm achieves a linear time complexity of O(N + M).
+
+To run in linear time, Rabin-Karp utilizes a rolling hash. This is a common technique used in modern text search.
+
+Finally, we have tested our code on multiple files. The execution is fast and reliable.
